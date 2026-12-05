@@ -33,7 +33,7 @@ Interactive slicers:
 ![Sales by Region](./screenshots/sales-by-region.png)
 
 ### Monthly Sales & Profit Trend
-![Monthly Trend](./screenshots/monthly-sales-profit-trend.png)
+![Monthly Trend](./screenshots/monthly-sales-and-profit-trend.png)
 
 ### Profit by Category
 ![Profit by Category](./screenshots/profit-by-category.png)
