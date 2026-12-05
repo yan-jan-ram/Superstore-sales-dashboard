@@ -3,14 +3,14 @@
 ![Excel](https://img.shields.io/badge/Analysis-Excel-orange?logo=microsoft-excel)
 ![DAX](https://img.shields.io/badge/Measures-DAX-blueviolet)
 
-# 🛒 Superstore Sales Dashboard — Power BI
+# Superstore Sales Dashboard — Power BI
 
 This Power BI dashboard provides a comprehensive analysis of Superstore sales, profit trends, regional performance, and product insights.  
 The project demonstrates **data modeling, DAX calculations, interactive visuals, and business-focused KPI storytelling**.
 
 ---
 
-## 📊 Dashboard Overview
+## Dashboard Overview
 
 ![Dashboard](./screenshots/dashboard.png)
 
@@ -27,28 +27,28 @@ Interactive slicers:
 
 ---
 
-## 📈 Key Visuals
+## Key Visuals
 
-### 🔹 Sales by Region
+### Sales by Region
 ![Sales by Region](./screenshots/sales-by-region.png)
 
-### 🔹 Monthly Sales & Profit Trend
+### Monthly Sales & Profit Trend
 ![Monthly Trend](./screenshots/monthly-sales-profit-trend.png)
 
-### 🔹 Profit by Category
+### Profit by Category
 ![Profit by Category](./screenshots/profit-by-category.png)
 
-### 🔹 Top 10 Products by Sales
+### Top 10 Products by Sales
 ![Top 10 Products](./screenshots/top-10-products-by-sales.png)
 
-### 🔹 Top Subcategories
+### Top Subcategories
 ![Top Subcategories](./screenshots/top-subcategories.png)
 
 ---
 
-## 🧮 Key DAX Measures
+## Key DAX Measures
 
-### **📌 Profit Margin %**
+### **Profit Margin %**
 ```DAX
 Profit Margin % =
 DIVIDE(
@@ -57,7 +57,7 @@ DIVIDE(
 )
 ```
 
-### **📌 Sales % of Total**
+### **Sales % of Total**
 ```DAX
 Sales % of Total =
 DIVIDE(
@@ -69,7 +69,7 @@ DIVIDE(
 )
 ```
 
-## 🛠 Tools Used
+## Tools Used
 
 - Power BI Desktop
 - Power Query (data cleaning & transformation)
@@ -77,7 +77,7 @@ DIVIDE(
 - Data modeling (star schema)
 
 
-## 📂 Project Structure
+## Project Structure
 ```DAX
 Superstore-sales-dashboard/
 │
@@ -87,7 +87,7 @@ Superstore-sales-dashboard/
 └── README.md
 ```
 
-## ⭐ Insights Delivered
+## Insights Delivered
 
 - West region generates the highest sales ($0.73M).
 - Technology category leads profit with $145K.
